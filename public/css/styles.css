@@ -1,0 +1,17 @@
+body{
+    font-family: 'Inter', sans-serif;
+    background-color: rgba(240, 248, 255, 0.781);
+}
+.navbar-brand{
+    font-weight: 600;
+}
+.card{
+    border: none;
+    border-radius: 12px;
+}
+.btn-primary{
+    border-radius: 8px;
+}
+.table th{
+    font-weight: 600;
+}
