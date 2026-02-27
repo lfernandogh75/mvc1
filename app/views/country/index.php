@@ -48,6 +48,11 @@ Operación realizada Correctamnete
                                     onclick="return confirm('¿Seguro que deseas eliminar este país?')">
                                     <i class="bi bi-trash"></i>
                                 </a>
+
+                                <a href="index.php?action=edit&id=<?= $country['id'] ?>"
+                                    class ="btn btn-sm btn-outline-primary">
+                                   <i class="bi bi-pencil"></i>
+                                </a>
                                             
                                 </td>
                             </tr>

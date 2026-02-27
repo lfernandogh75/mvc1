@@ -49,4 +49,26 @@ class CountryController
         header("Location: index.php?success=1");
         exit;
     }
+
+    public function edit(){
+        $id =$_GET['id']?? null;
+        if(!$id){
+            header("Location: index.php");
+            exit;
+        }
+        $country = $this->model->find($id);
+          $view = "../app/views/country/edit.php";
+         require "../app/views/layout/main.php";
+    }
+
+    public function update(){
+        $id = $_POST['id']?? null;
+        $name =$_POST['name']??null;
+        if($id && $name){
+            $this->model->update($id, $name);
+        }
+        header("Location: index.php?updated=1");
+        exit;
+    }
+
 }

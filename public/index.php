@@ -11,6 +11,16 @@ switch($action){
     case 'store':
         $controller->store();
         break;
+    case 'delete':
+        $controller->delete();
+        break;
+     case 'edit':
+        $controller->edit();
+        break;
+      case 'update':
+        $controller->update();
+        break;
+        
     default:
         $controller->index();
 }
